@@ -1,0 +1,2376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>  Grafiz Futbol - Benfica </title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="img/icono.png" rel="icon"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+</head>
+ 
+
+<body>
+
+  <!-------------------------------------- MENU  -------------------------------------->
+
+ <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+  <div class="container-fluid">
+      <a class="navbar-brand" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">
+          <img src="img/icono.png" alt="wikilogo" > 
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  EXPLORA
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">Inicio</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/portadas.html">Portadas</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/blog.html">Blog</a></li>
+              </ul>
+          </li>
+              <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      LIGAS
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-esp.html">La Liga</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ale.html">Bundesliga</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ing.html">Premier League</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-fra.html">Ligue 1</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ita.html">Serie A</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-uefa.html">Ligas UEFA</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga.conmebol.html">Ligas CONMEBOL</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-concacaf.html">Ligas CONCACAF</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-afc.html">Ligas AFC</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-caf.html">Ligas CAF</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ofc.html">Ligas OFC</a></li>
+                  </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  COPAS
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-esp.html">Copa del Rey</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ale.html">DFB Pokal</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing.html">FA CUP</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing-2.html">Carabao Cup</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-fra.html">Coupé de France</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ita.html">Coppa Italia</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-uefa.html">Copas UEFA</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-conmebol.html">Copas CONMEBOL</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-concacaf.html">Copas CONCACAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-afc.html">Copas AFC</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-caf.html">Copas CAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ofc.html">Copas OFC</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  SUPERCOPAS
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-esp.html">Super Copa ESP</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ale.html">Super Copa ALE</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ing.html">Super Copa ING</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-fra.html">Super Copa FRA</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ita.html">Super Copa ITA</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-uefa.html">Super Copa UEFA</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-conmebol.html">Super Copa CONMEBOL</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-concacaf.html">Super Copa CONCACAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-afc.html">Super Copa AFC</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-caf.html">Super Copa CAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ofc.html">Super Copa OFC</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  INTERNACIONAL
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-league.html">Champions League</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/europa-league.html">Europa League</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/conference-league.html">Conference League</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-europa.html">Super Copa Europa</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/libertadores.html">Libertadores</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-concacaf.html">Champions CONCACAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-afc.html">Champions AFC</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-caf.html">Champions CAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-ofc.html">Champions OFC</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/mundial-clubes.html">Mundial de Clubes</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-intercontinental.html">Copa Intercontinental </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-grobal-naciones.html">Copa Grobal Naciones</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  SELECCIÓN
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eurocopa.html">Eurocopa </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/nations-league.html">Nations League UEFA </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-america.html">Copa America </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oro.html">Copa Oro  </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-africana-naciones.html">Copa Africana Naciones</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-asiatica.html">Copa Asiatica </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oceania.html">Copa OFC </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Copa Mundial </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Eliminatorias Mundial </a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Otros...
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/temporadas.html">TEMPORADAS </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/premios.html">PREMIOS </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/fichajes.html">FICHAJES </a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/uniformes.html">UNIFORMES</a></li>
+              </ul>
+            </li>
+
+          </ul>
+          <form class="d-flex" role="search" id="searchForm">
+            <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+            <button class="btn btn-outline-success" type="button" onclick="redirectToPage()">Buscar</button>
+        </form>
+        <script>
+          function redirectToPage() {
+              window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+          }
+          document.getElementById('searchForm').addEventListener('click', function() {
+              window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+          });
+      </script>
+      </div>
+  </div>
+ </nav> <br>
+
+  <div class="fondo">
+
+    <!-------------------------------------- FONDO  -------------------------------------->
+
+    <div class="layout-wrapper">
+
+        <!-------------------------------------- CONTENIDO-TABLA -------------------------------------->
+        <div class="tabla-container1">
+          <div class="bloque-title">S. L. Benfica </div>
+    
+          <img class="imagen-superior" src="https://i.ibb.co/gZVM5r1T/portugal-benfica.png" alt="imagen">
+
+          <div class="bloque-title">Datos</div>
+          <div class="fila">
+            <span>Estadio</span>
+            <span>
+              <img class="mini-img" src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+              	Estádio da Luz
+            </span>
+          </div>
+          <div class="fila">
+            <span>Asociación</span>
+            <span>
+              <img class="mini-img" src="https://i.postimg.cc/XJZx0mFw/uefa.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+              UEFA
+            </span>
+          </div>
+          <div class="fila"><span>Apodo(s)</span><span> Encarnados <br> Glorioso </span></div>
+          <div class="fila"><span>Fundación</span><span> 28 de febrero de 1904 </span></div>
+          <div class="fila">
+            <span>Ubicación</span>
+            <span>
+              <img class="mini-img" src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+               Lisboa
+            </span>
+          </div>
+          <div class="fila">
+            <span>Ranking</span>
+            <span>
+              <img class="mini-img" src="https://i.postimg.cc/grKHDWFP/estrella-1.png" alt="img">
+              <img class="mini-img" src="https://i.postimg.cc/grKHDWFP/estrella-1.png" alt="img">
+              <img class="mini-img" src="https://i.postimg.cc/grKHDWFP/estrella-1.png" alt="img">
+              <img class="mini-img" src="https://i.postimg.cc/grKHDWFP/estrella-1.png" alt="img">
+              <img class="mini-img" src="https://i.postimg.cc/kB1N0vg1/estrella-3.png" alt="img">
+            </span>
+          </div>
+
+        </div>
+      
+        <!-------------------------------------- CONTENIDO 01 -------------------------------------->
+
+        <div class="contenido-derecha"> <br>
+
+          <!-------------------------------------- Texto-1 -------------------------------------->
+
+          <div class="text-1">
+
+            <div class="ficha-titulo">
+              <h2>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+                <span> S. L. Benfica  </span>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+              </h2>
+            </div>
+
+            <main class="solo-texto">
+              <header class="st-header">
+                <h1> Historia </h1>
+                <p class="st-lead"> El S.L. Benfica nació en Lisboa como un símbolo de grandeza y pasión popular, convirtiéndose en uno de los clubes más históricos de Portugal. Forjado en la ambición y el talento, construyó una identidad basada en el juego ofensivo y la mentalidad ganadora. Cada partido refleja el orgullo de las “Águilas” y la fuerza de una afición que vive el fútbol con intensidad. </p>
+              </header>
+            </main>
+
+          </div> <br>
+          
+          <!-------------------------------------- imagen estadio -------------------------------------->
+
+          <div class="ficha-titulo">
+            <h2>
+              <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+              <span> Estadio </span>
+              <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+            </h2>
+          </div>
+
+          <link rel="stylesheet" href="mini-tile.css">
+          <div class="fp-mini-tile" role="figure" aria-labelledby="fp-mini-caption-1">
+            <a class="fp-mini-tile__link" href="#" aria-label="Abrir detalle">
+              <figure class="fp-mini-tile__figure">
+                <div class="fp-mini-tile__img-wrap">
+                  <img
+                    class="fp-mini-tile__img"
+                    src="https://i.ibb.co/F4cr2mWz/portugal-estadio-da-luz.png"
+                    alt="Ilustración abstracta"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption class="fp-mini-tile__caption" id="fp-mini-caption-1">
+                  	Estádio da Luz
+                </figcaption>
+              </figure>
+            </a>
+          </div>
+
+          
+        </div>
+    </div> <br><br>
+
+    <!-------------------------------------- TablaGoleadoresx -------------------------------------->
+    
+    <div class="plantillaequipo">
+      <div class="pdx-layout">
+        <div class="pdx-caja">
+        <div class="pdx-modulo"> <img src="https://i.ibb.co/gZVM5r1T/portugal-benfica.png" alt="icono" class="pdx-imagen"> S. L. Benfica  2025-2026 </div> <br>
+
+  
+        <div class="layout">
+          <!-- COLUMNA IZQUIERDA -->
+          <div class="sidebar">
+            <div class="imagen-container">
+              <img id="imagen-principal2" src="https://i.ibb.co/XrLKQ819/portugal-benfica-25-26-1.png" alt="Jugador">
+            </div>
+            <div class="botones">
+              <button onclick="cambiarImagen2('https://i.ibb.co/XrLKQ819/portugal-benfica-25-26-1.png')">Local</button>
+              <button onclick="cambiarImagen2('https://i.ibb.co/yFMCVQJ5/portugal-benfica-25-26-2.png')">Visita</button>
+              <button onclick="cambiarImagen2('https://i.ibb.co/zH0r732P/portugal-benfica-25-26-3.png')">Alternativo</button>
+            </div>
+    
+            <script>
+              function cambiarImagen2(src) {
+                document.getElementById("imagen-principal2").src = src;
+              }
+            </script>
+            
+        </div>
+
+        <div class="campo-suplentes">
+
+          <!-- CAMPO -->
+        <div class="campo">
+          <!-- Delanteros -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">11</span>
+                <div class="nombre">Lukébakio</div>
+                <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">29</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono"  class="icono-esquina">
+                <span class="numero-circulo">14</span>
+                <div class="nombre">Pavlidis</div>
+                <img src="https://i.ibb.co/TmJ9Fkb/grecia.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">27</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono"  class="icono-esquina">
+                <span class="numero-circulo">25</span>
+                <div class="nombre">Prestianni</div>
+                <img src="https://i.ibb.co/NLfN2vQ/argentina.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 76</div>
+                  <div class="estrella">21</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Mediocampistas -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">20</span>
+                <div class="nombre">R. Ríos</div>
+                <img src="https://i.ibb.co/pZtNt58/colombia-1.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 76</div>
+                  <div class="estrella">26</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/qYQZMfnF/capitan-4.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">18</span>
+                <div class="nombre">L. Barreiro</div>
+                <img src="https://i.ibb.co/v6XyN2Kf/luxemburgo.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 76</div>
+                  <div class="estrella">26</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">10</span>
+                <div class="nombre">Sudakov</div>
+                <img src="https://i.ibb.co/877v19T/ucrania.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">24</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Defensas -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">3</span>
+                <div class="nombre">Obrador</div>
+                <img src="https://i.postimg.cc/ZYBDkBF1/espa-a.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 73</div>
+                  <div class="estrella">22</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">44</span>
+                <div class="nombre">Tomás A.</div>
+                <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">22</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/1fpmqNkJ/capitan.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">30</span>
+                <div class="nombre">Otamendi</div>
+                <img src="https://i.ibb.co/NLfN2vQ/argentina.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 78</div>
+                  <div class="estrella">37</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/j9R6mjcM/capitan-2.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">6</span>
+                <div class="nombre">Bah</div>
+                <img src="https://i.ibb.co/grZ3VDT/dinamarca.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">27</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Arquero -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/9mCBR0wD/capitan-3.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">1</span>
+                <div class="nombre">Trubin</div>
+                <img src="https://i.ibb.co/877v19T/ucrania.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">ARQ</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">24</div>
+                </div>
+                <span class="indicador" style="background:#ff9a03;"></span>
+              </div>
+            </div>
+          </div>
+          
+          
+        </div>
+      
+        <!-- SUPLENTES -->
+        <div class="suplentes">
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">27</span>
+              <div class="nombre">Bruma</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 76</div>
+                <div class="estrella">32</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">9</span>
+              <div class="nombre"> Ivanović</div>
+              <img src="https://i.ibb.co/fqk2m2c/croacia.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">23</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">87</span>
+              <div class="nombre">João Rafael</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 65</div>
+                <div class="estrella">17</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">8</span>
+              <div class="nombre">Aursnes</div>
+              <img src="https://i.ibb.co/rm0gsV4/noruega.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 76</div>
+                <div class="estrella">29</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">5</span>
+              <div class="nombre">Barrenechea</div>
+              <img src="https://i.ibb.co/NLfN2vQ/argentina.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">25</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">65</span>
+              <div class="nombre">Tamagnini</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 68</div>
+                <div class="estrella">18</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">26</span>
+              <div class="nombre">Dahl</div>
+              <img src="https://i.ibb.co/f1gyLFw/suecia.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">23</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">4</span>
+              <div class="nombre">António S.</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">21</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">17</span>
+              <div class="nombre">Dedić</div>
+              <img src="https://i.ibb.co/TPkDcbC/bosnie-herzegovine.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">24</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">71</span>
+              <div class="nombre">Leandro S.</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">21</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">24</span>
+              <div class="nombre">Soares</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">ARQ</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 73</div>
+                <div class="estrella">24</div>
+              </div>
+              <span class="indicador" style="background:#ff9a03;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">ARQ</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#ff9a03;"></span>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="ficha-titulo3">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span>DT</span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2>
+      </div>
+
+      <div class="fpunik-cardswrap">
+        <article class="fpunik-card" role="group" aria-label="Elemento 1">
+          <div class="fpunik-body">
+            <h4 class="fpunik-title"><img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono"> Lage </h4>
+          </div>
+          <div style="background: #ffffff; color: rgb(1, 1, 1);" class="fpunik-badge"> DT </div>
+        </article>
+         <article class="fpunik-card" role="group" aria-label="Elemento 1">
+          <div class="fpunik-body">
+            <h4 class="fpunik-title"><img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono"> Mourinho  </h4>
+          </div>
+          <div style="background: #ffffff; color: rgb(1, 1, 1);" class="fpunik-badge"> DT </div>
+        </article>
+    
+
+      </div>
+
+      <div class="ficha-titulo3">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span> Competiciónes </span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2>
+      </div>
+
+      <div class="contenedor-cuadros-unik">
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/fYBS9bkB/portugal-liga.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto"> Primeira Liga </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#ffffff;"> xx </div>
+        </div>
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/1YdT7BFd/portugal-copa.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto">  Taça de Portugal </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#ffffff;"> xx </div>
+        </div>
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/YTLLNZnR/portugal-copa2.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto"> Taça da Liga </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#ffffff;"> xx </div>
+        </div>
+        <div class="cuadro-unik">
+            <img src="https://i.ibb.co/HDMsz67t/portugal-supercopa.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+            <div class="cuadro-unik-info">
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+              <span class="cuadro-unik-texto"> SuperTaça </span>
+            </div>
+            <div class="cuadro-unik-caja" style="background:#e1ff00;"> 1 </div>
+        </div>
+        <div class="cuadro-unik">
+            <img src="https://i.ibb.co/mJXYR2T/uefa-champions-negro.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+            <div class="cuadro-unik-info">
+              <img src="https://i.postimg.cc/XJZx0mFw/uefa.png" alt="icono" class="cuadro-unik-icono">
+              <span class="cuadro-unik-texto">Champions League</span>
+            </div>
+            <div class="cuadro-unik-caja" style="background:#ffffff;"> xx </div>
+        </div>
+        
+      </div> <br>
+      </div>
+    </div> <br>
+    
+    
+    <!-------------------------------------- datos-palmares -------------------------------------->
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Palmarés Nacional </span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+    
+    <link rel="stylesheet" href="custom-table.css">
+    <div class="fp-table-wrapper">
+      <table class="fp-table">
+        <thead>
+          <tr>
+            <th>  </th>
+            <th> Torneo/Competición Nacional </th>
+            <th> Año </th>
+            <th> Título </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <img src="https://i.ibb.co/fYBS9bkB/portugal-liga.png" alt="icono 1" class="fp-table__img">
+            </td>
+            <td> Primeira Liga </td>
+            <td> 2023 </td>
+            <td> 38 </td>
+          </tr>
+          <tr>
+            <td>
+              <img src="https://i.ibb.co/1YdT7BFd/portugal-copa.png" alt="icono 1" class="fp-table__img">
+            </td>
+            <td> Taça de Portugal</td>
+            <td> 2017 </td>
+            <td> 26 </td>
+          </tr>
+          <tr>
+            <td>
+              <img src="https://i.ibb.co/YTLLNZnR/portugal-copa2.png" alt="icono 1" class="fp-table__img">
+            </td>
+            <td> Taça da Liga </td>
+            <td> 2025 </td>
+            <td> 8 </td>
+          </tr>
+          <tr>
+            <td>
+              <img src="https://i.ibb.co/HDMsz67t/portugal-supercopa.png" alt="icono 1" class="fp-table__img">
+            </td>
+            <td> SuperTaça </td>
+            <td> 2025 </td>
+            <td> 10 </td>
+          </tr>
+
+          
+        </tbody>
+      </table>
+    </div> <br>
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Palmarés Internacional </span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+    
+    <link rel="stylesheet" href="custom-table.css">
+    <div class="fp-table-wrapper">
+      <table class="fp-table">
+        <thead>
+          <tr>
+            <th>  </th>
+            <th> Torneo/Competición Internacional </th>
+            <th> Año </th>
+            <th> Título </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <img src="https://i.ibb.co/mJXYR2T/uefa-champions-negro.png" alt="icono 1" class="fp-table__img">
+            </td>
+            <td> Champions League </td>
+            <td> 1962 </td>
+            <td> 2 </td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+    </div> <br>
+
+    <!-------------------------------------- Acordeon-01 -------------------------------------->
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Indumentaria</span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+
+    <div class="Acordeon">
+      <div class="accordion-container">
+  
+        <!-- Acordeón 5 -->
+        <div class="accordion">
+          <button class="accordion-header">
+            Local <span class="icon">+</span>
+          </button>
+          <div class="accordion-content"> <br>
+
+            <!-------------------------------------- indumentaria-1 -------------------------------------->
+
+            <link rel="stylesheet" href="cards.css">
+            
+            <div class="fp-card-container">
+              <div class="fp-card">
+                <img src="https://i.ibb.co/XrLKQ819/portugal-benfica-25-26-1.png" alt="Ejemplo 1" class="fp-card__img">
+                <p class="fp-card__text1"> 2025-2026 </p>
+              </div>
+            
+              <div class="fp-card">
+                <img src="https://i.ibb.co/hJm0DCkJ/portugal-benfica-24-25-1.png" alt="Ejemplo 2" class="fp-card__img">
+                <p class="fp-card__text1"> 2024-2025 </p>
+              </div>
+
+              <div class="fp-card">
+                <img src="https://i.ibb.co/8gYmSzw6/portugal-benfica-23-24-1.png" alt="Ejemplo 2" class="fp-card__img">
+                <p class="fp-card__text1"> 2023-2024 </p>
+              </div>
+
+
+            </div> 
+            
+          </div>
+        </div>
+        <div class="accordion">
+          <button class="accordion-header">
+            Visitante <span class="icon">+</span>
+          </button>
+          <div class="accordion-content"> <br>
+
+            <!-------------------------------------- indumentaria-1 -------------------------------------->
+
+            <link rel="stylesheet" href="cards.css">
+            
+            <div class="fp-card-container">
+              <div class="fp-card">
+                <img src="https://i.ibb.co/yFMCVQJ5/portugal-benfica-25-26-2.png" alt="Ejemplo 1" class="fp-card__img">
+                <p class="fp-card__text1"> 2025-2026 </p>
+              </div>
+            
+              <div class="fp-card">
+                <img src="https://i.ibb.co/S7V5Bk7J/portugal-benfica-24-25-2.png" alt="Ejemplo 2" class="fp-card__img">
+                <p class="fp-card__text1"> 2024-2025 </p>
+              </div>
+
+              <div class="fp-card">
+                <img src="https://i.ibb.co/TdrmsWh/portugal-benfica-23-24-2.png" alt="Ejemplo 2" class="fp-card__img">
+                <p class="fp-card__text1"> 2023-2024 </p>
+              </div>
+
+
+            </div> 
+            
+          </div>
+        </div>
+        <div class="accordion">
+          <button class="accordion-header">
+            Alternativo <span class="icon">+</span>
+          </button>
+          <div class="accordion-content"> <br>
+
+            <!-------------------------------------- indumentaria-1 -------------------------------------->
+
+            <link rel="stylesheet" href="cards.css">
+            
+            <div class="fp-card-container">
+              <div class="fp-card">
+                <img src="https://i.ibb.co/zH0r732P/portugal-benfica-25-26-3.png" alt="Ejemplo 1" class="fp-card__img">
+                <p class="fp-card__text1"> 2025-2026 </p>
+              </div>
+            
+              <div class="fp-card">
+                <img src="https://i.ibb.co/N62t47sC/portugal-benfica-24-25-3.png" alt="Ejemplo 2" class="fp-card__img">
+                <p class="fp-card__text1"> 2024-2025 </p>
+              </div>
+
+              <div class="fp-card">
+                <img src="https://i.ibb.co/cSXLhm1N/portugal-benfica-23-24-3.png" alt="Ejemplo 2" class="fp-card__img">
+                <p class="fp-card__text1"> 2023-2024 </p>
+              </div>
+
+
+            </div> 
+          </div>
+        </div>
+      </div>
+    </div> <br>
+
+    <!-------------------------------------- Acordeon-02 -------------------------------------->
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Temporadas </span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+
+    <section class="neon-accordion-container">
+    
+        <div class="neon-accordion-item">
+          <button class="neon-accordion-header"> 2024-2025 </button>
+          <div class="neon-accordion-content">
+            
+            <!-------------------------------------- TablaGoleadoresx -------------------------------------->
+    
+    <div class="plantillaequipo">
+      <div class="pdx-layout">
+        <div class="pdx-caja">
+        <div class="pdx-modulo"> <img src="https://i.ibb.co/gZVM5r1T/portugal-benfica.png" alt="icono" class="pdx-imagen"> S. L. Benfica  2024-2025 </div> <br>
+
+  
+        <div class="layout">
+          <!-- COLUMNA IZQUIERDA -->
+          <div class="sidebar">
+            <div class="imagen-container">
+              <img id="imagen-principal1" src="https://i.ibb.co/hJm0DCkJ/portugal-benfica-24-25-1.png" alt="Jugador">
+            </div>
+            <div class="botones">
+              <button onclick="cambiarImagen1('https://i.ibb.co/hJm0DCkJ/portugal-benfica-24-25-1.png')">Local</button>
+              <button onclick="cambiarImagen1('https://i.ibb.co/S7V5Bk7J/portugal-benfica-24-25-2.png')">Visita</button>
+              <button onclick="cambiarImagen1('https://i.ibb.co/N62t47sC/portugal-benfica-24-25-3.png')">Alternativo</button>
+            </div>
+    
+            <script>
+              function cambiarImagen1(src) {
+                document.getElementById("imagen-principal1").src = src;
+              }
+            </script>
+            
+        </div>
+
+        <div class="campo-suplentes">
+
+          <!-- CAMPO -->
+        <div class="campo">
+          <!-- Delanteros -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">17</span>
+                <div class="nombre">Aktürkoğlu</div>
+                <img src="https://i.ibb.co/2gHGjq0/turquia.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">26</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono"  class="icono-esquina">
+                <span class="numero-circulo">14</span>
+                <div class="nombre">Pavlidis</div>
+                <img src="https://i.ibb.co/TmJ9Fkb/grecia.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 76</div>
+                  <div class="estrella">26</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/j9R6mjcM/capitan-2.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">11</span>
+                <div class="nombre">Di María</div>
+                <img src="https://i.ibb.co/NLfN2vQ/argentina.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 81</div>
+                  <div class="estrella">36</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Mediocampistas -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">10</span>
+                <div class="nombre">Kökçu</div>
+                <img src="https://i.ibb.co/2gHGjq0/turquia.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 76</div>
+                  <div class="estrella">23</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">18</span>
+                <div class="nombre">L. Barreiro</div>
+                <img src="https://i.ibb.co/v6XyN2Kf/luxemburgo.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">25</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">23</span>
+                <div class="nombre">Meïté</div>
+                <img src="https://i.ibb.co/TrmRWdh/francia.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">30</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Defensas -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">37</span>
+                <div class="nombre">Jan-Niklas</div>
+                <img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 74</div>
+                  <div class="estrella">26</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">44</span>
+                <div class="nombre">Tomás A.</div>
+                <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 74</div>
+                  <div class="estrella">21</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/1fpmqNkJ/capitan.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">30</span>
+                <div class="nombre">Otamendi</div>
+                <img src="https://i.ibb.co/NLfN2vQ/argentina.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 77</div>
+                  <div class="estrella">36</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/9mCBR0wD/capitan-3.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">6</span>
+                <div class="nombre">Bah</div>
+                <img src="https://i.ibb.co/grZ3VDT/dinamarca.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 76</div>
+                  <div class="estrella">26</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Arquero -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/qYQZMfnF/capitan-4.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">1</span>
+                <div class="nombre">Trubin</div>
+                <img src="https://i.ibb.co/877v19T/ucrania.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">ARQ</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 76</div>
+                  <div class="estrella">23</div>
+                </div>
+                <span class="indicador" style="background:#ff9a03;"></span>
+              </div>
+            </div>
+          </div>
+          
+          
+        </div>
+      
+        <!-- SUPLENTES -->
+        <div class="suplentes">
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">7</span>
+              <div class="nombre">Amdouni</div>
+              <img src="https://i.ibb.co/GPFZSd5/suiza.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">24</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">9</span>
+              <div class="nombre">Cabral</div>
+              <img src="https://i.ibb.co/wJwvpCV/brasil.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 76</div>
+                <div class="estrella">26</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">32</span>
+              <div class="nombre">Rollheiser</div>
+              <img src="https://i.ibb.co/NLfN2vQ/argentina.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 73</div>
+                <div class="estrella">24</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">8</span>
+              <div class="nombre">Aursnes</div>
+              <img src="https://i.ibb.co/rm0gsV4/noruega.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">28</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">61</span>
+              <div class="nombre">Florentino</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">25</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">65</span>
+              <div class="nombre">Tamagnini</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 65</div>
+                <div class="estrella">17</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">81</span>
+              <div class="nombre">Bajrami</div>
+              <img src="https://i.ibb.co/kxLHc6N/albania.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">22</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">19</span>
+              <div class="nombre">António S.</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">20</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">28</span>
+              <div class="nombre">Kaboré</div>
+              <img src="https://i.ibb.co/gyQYkFD/burkinafaso.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">23</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">24</span>
+              <div class="nombre">Soares</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">ARQ</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">23</div>
+              </div>
+              <span class="indicador" style="background:#ff9a03;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">ARQ</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#ff9a03;"></span>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="ficha-titulo3">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span>DT</span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2>
+      </div>
+
+      <div class="fpunik-cardswrap">
+        <article class="fpunik-card" role="group" aria-label="Elemento 1">
+          <div class="fpunik-body">
+            <h4 class="fpunik-title"><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="icono" class="cuadro-unik-icono"> Schmidt </h4>
+          </div>
+          <div style="background: #ffffff; color: rgb(1, 1, 1);" class="fpunik-badge"> DT </div>
+        </article>
+        <article class="fpunik-card" role="group" aria-label="Elemento 1">
+          <div class="fpunik-body">
+            <h4 class="fpunik-title"><img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono"> Lage </h4>
+          </div>
+          <div style="background: #ffffff; color: rgb(1, 1, 1);" class="fpunik-badge"> DT </div>
+        </article>
+    
+
+      </div>
+
+      <div class="ficha-titulo3">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span> Competiciónes </span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2>
+      </div>
+
+      <div class="contenedor-cuadros-unik">
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/fYBS9bkB/portugal-liga.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto"> Primeira Liga </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#fee70f;"> 2 </div>
+        </div>
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/1YdT7BFd/portugal-copa.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto">  Taça de Portugal </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#fee70f;"> 2 </div>
+        </div>
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/YTLLNZnR/portugal-copa2.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto"> Taça da Liga </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#e1ff00;"> 1 </div>
+        </div>
+        <div class="cuadro-unik">
+            <img src="https://i.ibb.co/HDMsz67t/portugal-supercopa.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+            <div class="cuadro-unik-info">
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+              <span class="cuadro-unik-texto"> SuperTaça </span>
+            </div>
+            <div class="cuadro-unik-caja" style="background:#fee70f;"> Semifinal </div>
+        </div>
+        <div class="cuadro-unik">
+            <img src="https://i.ibb.co/mJXYR2T/uefa-champions-negro.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+            <div class="cuadro-unik-info">
+              <img src="https://i.postimg.cc/XJZx0mFw/uefa.png" alt="icono" class="cuadro-unik-icono">
+              <span class="cuadro-unik-texto">Champions League</span>
+            </div>
+            <div class="cuadro-unik-caja" style="background:#ffffff;"> 1/8 </div>
+        </div>
+
+        
+      </div> <br>
+      </div>
+    </div> <br>
+
+          </div>
+        </div>
+
+
+        <div class="neon-accordion-item"> 
+            <button class="neon-accordion-header">  2023-2024  </button>
+            <div class="neon-accordion-content">
+              
+              <!-------------------------------------- TablaGoleadoresx -------------------------------------->
+    
+    <div class="plantillaequipo">
+      <div class="pdx-layout">
+        <div class="pdx-caja">
+        <div class="pdx-modulo"> <img src="https://i.ibb.co/gZVM5r1T/portugal-benfica.png" alt="icono" class="pdx-imagen"> S. L. Benfica  2023-2024 </div> <br>
+
+  
+        <div class="layout">
+          <!-- COLUMNA IZQUIERDA -->
+          <div class="sidebar">
+            <div class="imagen-container">
+              <img id="imagen-principal" src="https://i.ibb.co/8gYmSzw6/portugal-benfica-23-24-1.png" alt="Jugador">
+            </div>
+            <div class="botones">
+              <button onclick="cambiarImagen('https://i.ibb.co/8gYmSzw6/portugal-benfica-23-24-1.png')">Local</button>
+              <button onclick="cambiarImagen('https://i.ibb.co/TdrmsWh/portugal-benfica-23-24-2.png')">Visita</button>
+              <button onclick="cambiarImagen('https://i.ibb.co/cSXLhm1N/portugal-benfica-23-24-3.png')">Alternativo</button>
+            </div>
+    
+            <script>
+              function cambiarImagen(src) {
+                document.getElementById("imagen-principal").src = src;
+              }
+            </script>
+            
+        </div>
+
+        <div class="campo-suplentes">
+
+          <!-- CAMPO -->
+        <div class="campo">
+          <!-- Delanteros -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">8</span>
+                <div class="nombre">Aursnes</div>
+                <img src="https://i.ibb.co/rm0gsV4/noruega.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">27</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono"  class="icono-esquina">
+                <span class="numero-circulo">33</span>
+                <div class="nombre">Musa</div>
+                <img src="https://i.ibb.co/fqk2m2c/croacia.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 77</div>
+                  <div class="estrella">25</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/j9R6mjcM/capitan-2.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">11</span>
+                <div class="nombre">Di María</div>
+                <img src="https://i.ibb.co/NLfN2vQ/argentina.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 82</div>
+                  <div class="estrella">35</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Mediocampistas -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">10</span>
+                <div class="nombre">Kökçu</div>
+                <img src="https://i.ibb.co/2gHGjq0/turquia.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">22</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/qYQZMfnF/capitan-4.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">27</span>
+                <div class="nombre">Rafa S.</div>
+                <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 74</div>
+                  <div class="estrella">30</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/9mCBR0wD/capitan-3.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">20</span>
+                <div class="nombre">João Mário</div>
+                <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 77</div>
+                  <div class="estrella">30</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Defensas -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">13</span>
+                <div class="nombre">Jurásek</div>
+                <img src="https://i.ibb.co/p0VDvpR/republica-checa.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 74</div>
+                  <div class="estrella">23</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">5</span>
+                <div class="nombre">Morato</div>
+                <img src="https://i.ibb.co/wJwvpCV/brasil.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">22</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/1fpmqNkJ/capitan.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">30</span>
+                <div class="nombre">Otamendi</div>
+                <img src="https://i.ibb.co/NLfN2vQ/argentina.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 78</div>
+                  <div class="estrella">35</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">6</span>
+                <div class="nombre">Bah</div>
+                <img src="https://i.ibb.co/grZ3VDT/dinamarca.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">25</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Arquero -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">1</span>
+                <div class="nombre">Trubin</div>
+                <img src="https://i.ibb.co/877v19T/ucrania.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">ARQ</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">22</div>
+                </div>
+                <span class="indicador" style="background:#ff9a03;"></span>
+              </div>
+            </div>
+          </div>
+          
+          
+        </div>
+      
+        <!-- SUPLENTES -->
+        <div class="suplentes">
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">7</span>
+              <div class="nombre">Neres</div>
+              <img src="https://i.ibb.co/wJwvpCV/brasil.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 76</div>
+                <div class="estrella">26</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">9</span>
+              <div class="nombre">Cabral</div>
+              <img src="https://i.ibb.co/wJwvpCV/brasil.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">25</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">17</span>
+              <div class="nombre">Guedes</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 76</div>
+                <div class="estrella">26</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">19</span>
+              <div class="nombre">Tengstedt</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">23</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">61</span>
+              <div class="nombre">Florentino</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 73</div>
+                <div class="estrella">24</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">22</span>
+              <div class="nombre">Chiquinho</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">28</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">65</span>
+              <div class="nombre">Rafael R.</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">21</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">38</span>
+              <div class="nombre">Victor</div>
+              <img src="https://i.ibb.co/wJwvpCV/brasil.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 73</div>
+                <div class="estrella">25</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">19</span>
+              <div class="nombre">António S.</div>
+              <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 73</div>
+                <div class="estrella">19</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">14</span>
+              <div class="nombre">J. Bernat</div>
+              <img src="https://i.postimg.cc/ZYBDkBF1/espa-a.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 78</div>
+                <div class="estrella">30</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">45</span>
+              <div class="nombre">Kokubo</div>
+              <img src="https://i.ibb.co/C262k5R/japon.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">ARQ</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">22</div>
+              </div>
+              <span class="indicador" style="background:#ff9a03;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">ARQ</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#ff9a03;"></span>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="ficha-titulo3">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span>DT</span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2>
+      </div>
+
+      <div class="fpunik-cardswrap">
+        <article class="fpunik-card" role="group" aria-label="Elemento 1">
+          <div class="fpunik-body">
+            <h4 class="fpunik-title"><img src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="icono" class="cuadro-unik-icono"> Schmidt </h4>
+          </div>
+          <div style="background: #ffffff; color: rgb(1, 1, 1);" class="fpunik-badge"> DT </div>
+        </article>
+    
+
+      </div>
+
+      <div class="ficha-titulo3">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span> Competiciónes </span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2>
+      </div>
+
+      <div class="contenedor-cuadros-unik">
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/pvnLz1wQ/italia-liga.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto"> Primeira Liga </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#fee70f;"> 2 </div>
+        </div>
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/HDmLDmM4/italia-copa.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto">  Taça de Portugal </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#fee70f;"> Semifinal </div>
+        </div>
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/0VfDKZ5F/italia-supercopa.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto"> Taça da Liga </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#ffffff;"> 1/4 </div>
+        </div>
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/0VfDKZ5F/italia-supercopa.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/bdV55fS/portugal.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto"> SuperTaça </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#e1ff00;"> 1 </div>
+        </div>
+        <div class="cuadro-unik">
+            <img src="https://i.ibb.co/XLHW7mk/uefa-europaleague-negro.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+            <div class="cuadro-unik-info">
+              <img src="https://i.postimg.cc/XJZx0mFw/uefa.png" alt="icono" class="cuadro-unik-icono">
+              <span class="cuadro-unik-texto">Europa League</span>
+            </div>
+            <div class="cuadro-unik-caja" style="background:#ffffff;"> 1/4 </div>
+        </div>
+        <div class="cuadro-unik">
+            <img src="https://i.ibb.co/mJXYR2T/uefa-champions-negro.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+            <div class="cuadro-unik-info">
+              <img src="https://i.postimg.cc/XJZx0mFw/uefa.png" alt="icono" class="cuadro-unik-icono">
+              <span class="cuadro-unik-texto">Champions League</span>
+            </div>
+            <div class="cuadro-unik-caja" style="background:#4df13e8c;"> Fase de Grupos </div>
+        </div>
+        
+      </div> <br>
+      </div>
+    </div> <br>
+              
+            </div>
+        </div>
+    
+      </section><br>
+    
+      <script>
+        // Script básico para abrir/cerrar el acordeón
+        document.querySelectorAll(".neon-accordion-header").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const content = btn.nextElementSibling;
+            btn.classList.toggle("active");
+    
+            if (content.style.maxHeight) {
+              content.style.maxHeight = null;
+            } else {
+              content.style.maxHeight = content.scrollHeight + "px";
+            }
+          });
+        });
+    </script>
+    
+    <!-------------------------------------- palmares-1 -------------------------------------->
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Resumen Estadistico </span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+
+    <section class="fpplm-wrap">
+
+      <article class="fpplm-row">
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/fYBS9bkB/portugal-liga.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Primeira Liga </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> xx </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#fee70f;"> 2 </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#fee70f;"> 2 </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/1YdT7BFd/portugal-copa.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Taça de Portugal </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> xx </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#fee70f;"> 2 </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#fee70f;"> Semifinal </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/YTLLNZnR/portugal-copa2.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Taça da Liga </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> xx </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#e1ff00;"> 1 </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> 1/4 </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/HDMsz67t/portugal-supercopa.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> SuperTaça </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#e1ff00;"> 1 </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#fee70f;"> Semifinal </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#e1ff00;"> 1 </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/p4m2GKX/uefa-conference-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Conference League </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/XLHW7mk/uefa-europaleague-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Europa League </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> 1/4 </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/mJXYR2T/uefa-champions-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Champions League </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> xx </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> 1/4 </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#4df13e8c;"> Fase de Grupos </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/JFrp6vRF/uefa-supercopa-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Super Copa Europa </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/NgDWgJh0/fifa-mundialclubes.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Mundial Clubes </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/vHf6TJj/uefa-copaintercontinental.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Copa Intercontinental </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/qNYYSJR/fifa-cupglobalnations-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Cup Global Nations </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        
+      </article>
+    </section>
+
+    <!-------------------------------------- buscador-01-club  -------------------------------------->
+
+    <div class="ficha-titulo1">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span>Seleccionar Equipo</span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2> <img src="img/fondo" alt="">
+    </div>
+
+    <div class="fifa-box">
+    
+      <!-- Asociación -->
+      <div class="fifa-section">
+        <button class="fifa-arrow" onclick="changeAssociation(-1)">⬅</button>
+        <img id="fifa-association-img" src="" alt="Asociación" class="fifa-image">
+        <button class="fifa-arrow" onclick="changeAssociation(1)">➡</button>
+      </div>
+      <p id="fifa-association-name" class="fifa-title"></p>
+      <!-- País -->
+      <div class="fifa-section">
+        <button class="fifa-arrow" onclick="changeCountry(-1)">⬅</button>
+        <img id="fifa-country-img" src="" alt="País" class="fifa-image">
+        <button class="fifa-arrow" onclick="changeCountry(1)">➡</button>
+      </div>
+      <p id="fifa-country-name" class="fifa-title"></p>
+      <!-- Club -->
+      <div class="fifa-section">
+        <button class="fifa-arrow" onclick="changeClub(-1)">⬅</button>
+        <img id="fifa-club-img" src="" alt="Club" class="fifa-image-club">
+        <button class="fifa-arrow" onclick="changeClub(1)">➡</button>
+      </div>
+      <p id="fifa-club-name" class="fifa-title"></p>
+      <!-- Botón seleccionar -->
+      <a id="fifa-select-btn" href="#" class="fifa-button" target="_blank">Escoger</a>
+  
+    </div>
+    
+  </div>
+
+  <!-------------------------------------- FOOTER  -------------------------------------->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <footer class="galaxy-footer">
+    <!-- Franja superior -->
+    <div class="gf-top-banner">
+      <a href="https://grafizmultiweb.github.io/wiki-grafiz/" class="gf-logo-link">
+        <img src="https://i.ibb.co/VWW634q7/grafiz-wikigrafiz-logo.png" alt="Wiki Fútbol" class="gf-logo">
+      </a>
+    </div>
+  
+    <!-- Contenido principal -->
+    <div class="gf-main">
+      
+      <!-- Logo + Descripción -->
+      <div class="gf-section gf-about">
+        <img src="img/icono.png" alt="logo" class="gf-logo"> <br>
+        <p class="gf-text">
+          Bienvenido a Grafiz Fútbol, un espacio donde encontrarás ilustraciones personalizadas de equipos, junto con información detallada, estadísticas y noticias. Todo del fútbol reunido en un solo lugar.
+        </p>
+      </div>
+  
+
+      <!-- Enlaces útiles -->
+      <div class="gf-section gf-links">
+        <h3 class="gf-title">Explora</h3>
+        <ul>
+          <li><a href="#" class="gf-link">Inicio</a></li>
+          <li><a href="https://grafizmultiweb.github.io/wiki-grafiz/sobre-nosotros.html" class="gf-link">Sobre Nosotros</a></li>
+          <li><a href="https://grafizmultiweb.github.io/grafiz-multiweb/servicios.html" class="gf-link">Servicios</a></li>
+          <li><a href="https://grafizmultiweb.github.io/MiPortafolio-FelipePulido/" class="gf-link">Portafolio</a></li>
+          <li><a href="https://w.app/1hp6qi" class="gf-link">Contacto</a></li>
+        </ul>
+      </div>
+  
+      <!-- Proyectos recientes -->
+      <div class="gf-section gf-projects">
+        <h3 class="gf-title">Canales</h3>
+        <a href="https://grafizmultiweb.github.io/grafiz-multiweb/" class="gf-project">
+          <img src="https://i.ibb.co/6RhNnbF6/grafiz-logo.png" alt="p1" class="gf-thumb">
+          <span>Grafiz MultiWeb</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizfutbol/" class="gf-project">
+          <img src="https://i.ibb.co/9HbBxjym/grafiz-grafizfutbol-logo.png" alt="p2" class="gf-thumb">
+          <span>Grafiz Futbol</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizcomics/" class="gf-project">
+          <img src="https://i.ibb.co/0yrmDskn/grafiz-grafizcomics-logo.png" alt="p3" class="gf-thumb">
+          <span>Grafiz Comics</span>
+        </a>
+      </div>
+    </div> 
+
+  
+    <!-- Redes sociales --> 
+    <div class="gf-social">
+      <a href="https://www.instagram.com/grafi_z?igsh=MTFzcHhmY3doZWUzOQ==" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/9kp24fX4/icono-instagram.png" alt="Instagram">
+      </a>
+      <a href="https://www.facebook.com/share/1EpBCpL2F2/" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/67rtSF2w/icono-facebook.png" alt="Facebook">
+      </a>
+      <a href="https://w.app/1hp6qi" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/KxsKNTkB/icono-whatsapp.png" alt="Whatsapp">
+      </a>
+      <a href="https://www.youtube.com/channel/UC_Tm_gXBYH-zNnCLjwzZ-Nw" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/dwsq4byt/icono-youtube.png" alt="YouTube">
+      </a>
+      <a href="https://www.behance.net/felipepulido4" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/DDC1kvJB/icono-behance.png" alt="Behance">
+      </a>
+      <a href="https://www.linkedin.com/in/felipe-pulido-12807a339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/Q7Y2J1Yt/icono-linkedin.png" alt="LinkedIn">
+      </a>
+    </div>
+  
+    <!-- Derechos -->
+    <div class="gf-bottom-bar">
+      <p>© 2025 Todos los derechos reservados Grafiz MultiWeb | Felipe Pulido </p>
+    </div>
+  </footer>
+
+
+
+<script src="Javascript/script.js"></script>
+</body>
+</html>

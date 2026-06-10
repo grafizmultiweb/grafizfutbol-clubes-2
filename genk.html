@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>  Grafiz Futbol - Genk </title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="img/icono.png" rel="icon"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+</head>
+ 
+
+<body>
+
+  <!-------------------------------------- MENU  -------------------------------------->
+
+ <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+  <div class="container-fluid">
+      <a class="navbar-brand" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">
+          <img src="img/icono.png" alt="wikilogo" > 
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  EXPLORA
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">Inicio</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/portadas.html">Portadas</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/blog.html">Blog</a></li>
+              </ul>
+          </li>
+              <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      LIGAS
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-esp.html">La Liga</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ale.html">Bundesliga</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ing.html">Premier League</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-fra.html">Ligue 1</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ita.html">Serie A</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-uefa.html">Ligas UEFA</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga.conmebol.html">Ligas CONMEBOL</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-concacaf.html">Ligas CONCACAF</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-afc.html">Ligas AFC</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-caf.html">Ligas CAF</a></li>
+                      <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ofc.html">Ligas OFC</a></li>
+                  </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  COPAS
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-esp.html">Copa del Rey</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ale.html">DFB Pokal</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing.html">FA CUP</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing-2.html">Carabao Cup</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-fra.html">Coupé de France</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ita.html">Coppa Italia</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-uefa.html">Copas UEFA</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-conmebol.html">Copas CONMEBOL</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-concacaf.html">Copas CONCACAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-afc.html">Copas AFC</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-caf.html">Copas CAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ofc.html">Copas OFC</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  SUPERCOPAS
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-esp.html">Super Copa ESP</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ale.html">Super Copa ALE</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ing.html">Super Copa ING</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-fra.html">Super Copa FRA</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ita.html">Super Copa ITA</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-uefa.html">Super Copa UEFA</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-conmebol.html">Super Copa CONMEBOL</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-concacaf.html">Super Copa CONCACAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-afc.html">Super Copa AFC</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-caf.html">Super Copa CAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ofc.html">Super Copa OFC</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  INTERNACIONAL
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-league.html">Champions League</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/europa-league.html">Europa League</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/conference-league.html">Conference League</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-europa.html">Super Copa Europa</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/libertadores.html">Libertadores</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-concacaf.html">Champions CONCACAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-afc.html">Champions AFC</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-caf.html">Champions CAF</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-ofc.html">Champions OFC</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/mundial-clubes.html">Mundial de Clubes</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-intercontinental.html">Copa Intercontinental </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-grobal-naciones.html">Copa Grobal Naciones</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  SELECCIÓN
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eurocopa.html">Eurocopa </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/nations-league.html">Nations League UEFA </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-america.html">Copa America </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oro.html">Copa Oro  </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-africana-naciones.html">Copa Africana Naciones</a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-asiatica.html">Copa Asiatica </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oceania.html">Copa OFC </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Copa Mundial </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Eliminatorias Mundial </a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Otros...
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/temporadas.html">TEMPORADAS </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/premios.html">PREMIOS </a></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/fichajes.html">FICHAJES </a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/uniformes.html">UNIFORMES</a></li>
+              </ul>
+            </li>
+
+          </ul>
+          <form class="d-flex" role="search" id="searchForm">
+            <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+            <button class="btn btn-outline-success" type="button" onclick="redirectToPage()">Buscar</button>
+        </form>
+        <script>
+          function redirectToPage() {
+              window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+          }
+          document.getElementById('searchForm').addEventListener('click', function() {
+              window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+          });
+      </script>
+      </div>
+  </div>
+ </nav> <br>
+
+  <div class="fondo">
+
+    <!-------------------------------------- FONDO  -------------------------------------->
+
+    <div class="layout-wrapper">
+
+        <!-------------------------------------- CONTENIDO-TABLA -------------------------------------->
+        <div class="tabla-container1">
+          <div class="bloque-title">K. R. C. Genk</div>
+    
+          <img class="imagen-superior" src="https://i.ibb.co/v6NT3JZ3/belgica-genk.png" alt="imagen">
+
+          <div class="bloque-title">Datos</div>
+          <div class="fila">
+            <span>Estadio</span>
+            <span>
+              <img class="mini-img" src="https://i.ibb.co/R4CQtyk/belgica.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+              Cegeka Arena
+            </span>
+          </div>
+          <div class="fila">
+            <span>Asociación</span>
+            <span>
+              <img class="mini-img" src="https://i.postimg.cc/XJZx0mFw/uefa.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+              UEFA
+            </span>
+          </div>
+          <div class="fila"><span>Apodo(s)</span><span> Azul-Blanco </span></div>
+          <div class="fila"><span>Fundación</span><span> 1923 </span></div>
+          <div class="fila">
+            <span>Ubicación</span>
+            <span>
+              <img class="mini-img" src="https://i.ibb.co/R4CQtyk/belgica.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+              	Genk
+            </span>
+          </div>
+          <div class="fila">
+            <span>Ranking</span>
+            <span>
+              <img class="mini-img" src="https://i.postimg.cc/grKHDWFP/estrella-1.png" alt="img">
+              <img class="mini-img" src="https://i.postimg.cc/grKHDWFP/estrella-1.png" alt="img">
+              <img class="mini-img" src="https://i.postimg.cc/grKHDWFP/estrella-1.png" alt="img">
+              <img class="mini-img" src="https://i.postimg.cc/kB1N0vg1/estrella-3.png" alt="img">
+              <img class="mini-img" src="https://i.postimg.cc/kB1N0vg1/estrella-3.png" alt="img">
+            </span>
+          </div>
+
+        </div>
+      
+        <!-------------------------------------- CONTENIDO 01 -------------------------------------->
+
+        <div class="contenido-derecha"> <br>
+
+          <!-------------------------------------- Texto-1 -------------------------------------->
+
+          <div class="text-1">
+
+            <div class="ficha-titulo">
+              <h2>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+                <span> K. R. C. Genk </span>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+              </h2>
+            </div>
+
+            <main class="solo-texto">
+              <header class="st-header">
+                <h1> Historia </h1>
+                <p class="st-lead"> El KRC Genk nació en Bélgica como un club joven pero ambicioso, construido con la unión de equipos locales y una visión de crecimiento. Con el tiempo se convirtió en uno de los protagonistas del fútbol belga, destacándose por su cantera y su estilo competitivo. Cada partido refleja el orgullo de Genk y la determinación de seguir formando talento y luchando por títulos. </p>
+              </header>
+            </main>
+
+          </div> <br>
+          
+          <!-------------------------------------- imagen estadio -------------------------------------->
+
+          <div class="ficha-titulo">
+            <h2>
+              <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+              <span> Estadio </span>
+              <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+            </h2>
+          </div>
+
+          <link rel="stylesheet" href="mini-tile.css">
+          <div class="fp-mini-tile" role="figure" aria-labelledby="fp-mini-caption-1">
+            <a class="fp-mini-tile__link" href="#" aria-label="Abrir detalle">
+              <figure class="fp-mini-tile__figure">
+                <div class="fp-mini-tile__img-wrap">
+                  <img
+                    class="fp-mini-tile__img"
+                    src="https://i.ibb.co/Gf2KwhyY/belgica-cogeka-arena.png"
+                    alt="Ilustración abstracta"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption class="fp-mini-tile__caption" id="fp-mini-caption-1">
+                  Cegeka Arena
+                </figcaption>
+              </figure>
+            </a>
+          </div>
+
+          
+        </div>
+    </div> <br><br>
+
+    <!-------------------------------------- TablaGoleadoresx -------------------------------------->
+    
+    <div class="plantillaequipo">
+      <div class="pdx-layout">
+        <div class="pdx-caja">
+        <div class="pdx-modulo"> <img src="https://i.ibb.co/v6NT3JZ3/belgica-genk.png" alt="icono" class="pdx-imagen"> K. R. C. Genk 2025-2026 </div> <br>
+
+  
+        <div class="layout">
+          <!-- COLUMNA IZQUIERDA -->
+          <div class="sidebar">
+            <div class="imagen-container">
+              <img id="imagen-principal" src="https://i.ibb.co/6c1XkwhB/belgica-genk-25-26-1.png" alt="Jugador">
+            </div>
+            <div class="botones">
+              <button onclick="cambiarImagen('https://i.ibb.co/6c1XkwhB/belgica-genk-25-26-1.png')">Local</button>
+              <button onclick="cambiarImagen('https://i.ibb.co/Fkrp6f6j/belgica-genk-25-26-2.png')">Visita</button>
+              <button onclick="cambiarImagen('https://i.ibb.co/6JZVg8wt/belgica-genk-25-26-3.png')">Alternativo</button>
+            </div>
+    
+            <script>
+              function cambiarImagen(src) {
+                document.getElementById("imagen-principal").src = src;
+              }
+            </script>
+            
+        </div>
+
+        <div class="campo-suplentes">
+
+          <!-- CAMPO -->
+        <div class="campo">
+          <!-- Delanteros -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">11</span>
+                <div class="nombre">Oyen</div>
+                <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 74</div>
+                  <div class="estrella">23</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono"  class="icono-esquina">
+                <span class="numero-circulo">9</span>
+                <div class="nombre">Hyeon-gyu</div>
+                <img src="https://i.ibb.co/T1GDjTS/corea-sur.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 76</div>
+                  <div class="estrella">25</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">7</span>
+                <div class="nombre">Baah</div>
+                <img src="https://i.ibb.co/Bf0zTCQ/ghana.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DLD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 73</div>
+                  <div class="estrella">22</div>
+                </div>
+                <span class="indicador" style="background:#2bdfff;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Mediocampistas -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">23</span>
+                <div class="nombre">Steuckers</div>
+                <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 74</div>
+                  <div class="estrella">25</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/1fpmqNkJ/capitan.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">8</span>
+                <div class="nombre">Heynen</div>
+                <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 76</div>
+                  <div class="estrella">30</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/qYQZMfnF/capitan-4.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">17</span>
+                <div class="nombre">Hrošovský</div>
+                <img src="https://i.ibb.co/YR84CmM/eslovaquia.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">MDD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">32</div>
+                </div>
+                <span class="indicador" style="background:#4df51f;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Defensas -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">6</span>
+                <div class="nombre">Smets</div>
+                <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFI</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">23</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">19</span>
+                <div class="nombre">Y. Medina</div>
+                <img src="https://i.ibb.co/fvyq2zg/ecuador.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 74</div>
+                  <div class="estrella">22</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/9mCBR0wD/capitan-3.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">18</span>
+                <div class="nombre">Kayembe</div>
+                <img src="https://i.ibb.co/wsktsMs/republica-d-congo.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFC</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">32</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">3</span>
+                <div class="nombre">Sadick</div>
+                <img src="https://i.postimg.cc/ZYBDkBF1/espa-a.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">DFD</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 74</div>
+                  <div class="estrella">26</div>
+                </div>
+                <span class="indicador" style="background:#fbff00;"></span>
+              </div>
+            </div>
+          </div>
+          <!-- Arquero -->
+          <div class="fila1">
+            <div class="slot">
+              <div class="card" draggable="true">
+                <img src="https://i.ibb.co/j9R6mjcM/capitan-2.png" alt="icono" class="icono-esquina">
+                <span class="numero-circulo">1</span>
+                <div class="nombre">Crombrugge	</div>
+                <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+                <div class="posicion">ARQ</div>
+                <div class="estrellas">
+                  <div class="estrella">⭐ 75</div>
+                  <div class="estrella">33</div>
+                </div>
+                <span class="indicador" style="background:#ff9a03;"></span>
+              </div>
+            </div>
+          </div>
+          
+          
+        </div>
+      
+        <!-- SUPLENTES -->
+        <div class="suplentes">
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">99</span>
+              <div class="nombre">	Jasbel</div>
+              <img src="https://i.ibb.co/Bf0zTCQ/ghana.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">25</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">99</span>
+              <div class="nombre">Arokodare</div>
+              <img src="https://i.ibb.co/8rS5gP5/nigeria.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">26</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">28</span>
+              <div class="nombre">Lendfers</div>
+              <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DLD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 67</div>
+                <div class="estrella">18</div>
+              </div>
+              <span class="indicador" style="background:#2bdfff;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">21</span>
+              <div class="nombre">Bangoura</div>
+              <img src="https://i.ibb.co/pZfrWTh/guinea.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 75</div>
+                <div class="estrella">23</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">24</span>
+              <div class="nombre">Sattlberger</div>
+              <img src="https://i.ibb.co/wg3mYd2/austria.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">23</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">15</span>
+              <div class="nombre">Claes</div>
+              <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 73</div>
+                <div class="estrella">22</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">MDD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#4df51f;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">27</span>
+              <div class="nombre"> Nkuba</div>
+              <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFI</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 73</div>
+                <div class="estrella">25</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">34</span>
+              <div class="nombre">Palacios</div>
+              <img src="https://i.ibb.co/NsmbHzy/venezuela-1.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 73</div>
+                <div class="estrella">22</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">2</span>
+              <div class="nombre">Kayden</div>
+              <img src="https://i.ibb.co/y0ngDr9/usa.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">24</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">-</span>
+              <div class="nombre">-</div>
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFC</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ -</div>
+                <div class="estrella">-</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">77</span>
+              <div class="nombre">El Ouahdi</div>
+              <img src="https://i.ibb.co/2hZttvN/marruecos.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">DFD</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">25</div>
+              </div>
+              <span class="indicador" style="background:#fbff00;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">39</span>
+              <div class="nombre">Penders</div>
+              <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">ARQ</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 74</div>
+                <div class="estrella">21</div>
+              </div>
+              <span class="indicador" style="background:#ff9a03;"></span>
+            </div>
+          </div>
+          <div class="slot">
+            <div class="card" draggable="true">
+              <img src="https://i.ibb.co/nshQj9k7/icon-tranparente-bandera.png" alt="icono" class="icono-esquina">
+              <span class="numero-circulo">78</span>
+              <div class="nombre">Leysen</div>
+              <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="bandera" class="imagen-nombre">
+              <div class="posicion">ARQ</div>
+              <div class="estrellas">
+                <div class="estrella">⭐ 65</div>
+                <div class="estrella">17</div>
+              </div>
+              <span class="indicador" style="background:#ff9a03;"></span>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <div class="ficha-titulo3">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span>DT</span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2>
+      </div>
+
+      <div class="fpunik-cardswrap">
+        <article class="fpunik-card" role="group" aria-label="Elemento 1">
+          <div class="fpunik-body">
+            <h4 class="fpunik-title"><img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="icono" class="cuadro-unik-icono"> Hayen </h4>
+          </div>
+          <div style="background: #ffffff; color: rgb(1, 1, 1);" class="fpunik-badge"> DT </div>
+        </article>
+    
+
+      </div>
+
+      <div class="ficha-titulo3">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span> Competiciónes </span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2>
+      </div>
+
+      <div class="contenedor-cuadros-unik">
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/t7j97qd/belgica-liga.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto"> Jupiler Pro League </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#ffffff;"> xx </div>
+        </div>
+        <div class="cuadro-unik">
+          <img src="https://i.ibb.co/V08N45w3/belgica-copa.png" alt="Imagen ejemplo" class="cuadro-unik-img">
+          <div class="cuadro-unik-info">
+            <img src="https://i.ibb.co/R4CQtyk/belgica.png" alt="icono" class="cuadro-unik-icono">
+            <span class="cuadro-unik-texto">  Copa de Bélgica </span>
+          </div>
+          <div class="cuadro-unik-caja" style="background:#ffffff;"> xx </div>
+        </div>
+        
+        
+      </div> <br>
+      </div>
+    </div> <br>
+    
+    
+    <!-------------------------------------- datos-palmares -------------------------------------->
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Palmarés Nacional </span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+    
+    <link rel="stylesheet" href="custom-table.css">
+    <div class="fp-table-wrapper">
+      <table class="fp-table">
+        <thead>
+          <tr>
+            <th>  </th>
+            <th> Torneo/Competición Nacional </th>
+            <th> Año </th>
+            <th> Título </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <img src="https://i.ibb.co/t7j97qd/belgica-liga.png" alt="icono 1" class="fp-table__img">
+            </td>
+            <td> Jupiler Pro League </td>
+            <td> 2019 </td>
+            <td> 4 </td>
+          </tr>
+          <tr>
+            <td>
+              <img src="https://i.ibb.co/V08N45w3/belgica-copa.png" alt="icono 1" class="fp-table__img">
+            </td>
+            <td> Copa de Bélgica </td>
+            <td> 2021 </td>
+            <td> 5 </td>
+          </tr>
+          <tr>
+            <td>
+              <img src="https://i.ibb.co/wZSb6pSm/belgica-supercopa.png" alt="icono 1" class="fp-table__img">
+            </td>
+            <td> Super copa de Bélgica </td>
+            <td> 2019 </td>
+            <td> 2 </td>
+          </tr>
+
+          
+        </tbody>
+      </table>
+    </div> <br>
+
+
+    
+    <!-------------------------------------- Acordeon-01 -------------------------------------->
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Indumentaria</span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+
+    <div class="Acordeon">
+      <div class="accordion-container">
+  
+        <!-- Acordeón 5 -->
+        <div class="accordion">
+          <button class="accordion-header">
+            Local <span class="icon">+</span>
+          </button>
+          <div class="accordion-content"> <br>
+
+            <!-------------------------------------- indumentaria-1 -------------------------------------->
+
+            <link rel="stylesheet" href="cards.css">
+            
+            <div class="fp-card-container">
+              <div class="fp-card">
+                <img src="https://i.ibb.co/6c1XkwhB/belgica-genk-25-26-1.png" alt="Ejemplo 1" class="fp-card__img">
+                <p class="fp-card__text1"> 2025-2026 </p>
+              </div>
+            
+
+            </div> 
+            
+          </div>
+        </div>
+        <div class="accordion">
+          <button class="accordion-header">
+            Visitante <span class="icon">+</span>
+          </button>
+          <div class="accordion-content"> <br>
+
+            <!-------------------------------------- indumentaria-1 -------------------------------------->
+
+            <link rel="stylesheet" href="cards.css">
+            
+            <div class="fp-card-container">
+              <div class="fp-card">
+                <img src=" https://i.ibb.co/Fkrp6f6j/belgica-genk-25-26-2.png" alt="Ejemplo 1" class="fp-card__img">
+                <p class="fp-card__text1"> 2025-2026 </p>
+              </div>
+            
+
+            </div> 
+            
+          </div>
+        </div>
+        <div class="accordion">
+          <button class="accordion-header">
+            Alternativo <span class="icon">+</span>
+          </button>
+          <div class="accordion-content"> <br>
+
+            <!-------------------------------------- indumentaria-1 -------------------------------------->
+
+            <link rel="stylesheet" href="cards.css">
+            
+            <div class="fp-card-container">
+              <div class="fp-card">
+                <img src="https://i.ibb.co/6JZVg8wt/belgica-genk-25-26-3.png" alt="Ejemplo 1" class="fp-card__img">
+                <p class="fp-card__text1"> 2025-2026 </p>
+              </div>
+
+
+            </div> 
+          </div>
+        </div>
+      </div>
+    </div> <br>
+
+    <!-------------------------------------- Acordeon-02 -------------------------------------->
+
+    <div class="ficha-titulo1">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span> Temporadas </span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2>
+      </div>
+  
+      <section class="neon-accordion-container">
+      
+          <div class="neon-accordion-item">
+            <button class="neon-accordion-header"> 2025-2026 </button>
+            <div class="neon-accordion-content">
+              
+              <!-- xxxxx -->
+  
+            </div>
+          </div>
+      
+        </section><br>
+      
+        <script>
+          // Script básico para abrir/cerrar el acordeón
+          document.querySelectorAll(".neon-accordion-header").forEach(btn => {
+            btn.addEventListener("click", () => {
+              const content = btn.nextElementSibling;
+              btn.classList.toggle("active");
+      
+              if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+              } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+              }
+            });
+          });
+      </script>
+    
+    
+    <!-------------------------------------- palmares-1 -------------------------------------->
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Resumen Estadistico </span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+
+    <section class="fpplm-wrap">
+
+      <article class="fpplm-row">
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/t7j97qd/belgica-liga.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Jupiler Pro League </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> xx </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> 3 </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> 5 </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/V08N45w3/belgica-copa.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Copa de Bélgica </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> xx </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#fee70f;"> Semifinal </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> 1/8 </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/wZSb6pSm/belgica-supercopa.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Super copa de Bélgica </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/p4m2GKX/uefa-conference-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Conference League </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/XLHW7mk/uefa-europaleague-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Europa League </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/mJXYR2T/uefa-champions-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Champions League </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/JFrp6vRF/uefa-supercopa-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Super Copa Europa </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/NgDWgJh0/fifa-mundialclubes.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Mundial Clubes </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/vHf6TJj/uefa-copaintercontinental.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Copa Intercontinental </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2025-2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2024-2025 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2023-2024 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        <div class="fpplm-top">
+          <img class="fpplm-thumb" src="https://i.ibb.co/qNYYSJR/fifa-cupglobalnations-negro.png" alt="logo" />
+          <div class="fpplm-title-block">
+            <h3 class="fpplm-title"> Cup Global Nations </h3>
+          </div>
+        </div>
+        <div class="fpplm-bottom">
+          <p class="fpplm-left"> 2026 </p>
+          <p class="fpplm-right" style="background-color:#ffffff;"> - </p>
+        </div>
+        
+      </article>
+    </section>
+
+    <!-------------------------------------- buscador-01-club  -------------------------------------->
+
+    <div class="ficha-titulo1">
+        <h2>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+          <span>Seleccionar Equipo</span>
+          <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+        </h2> <img src="img/fondo" alt="">
+    </div>
+
+    <div class="fifa-box">
+    
+      <!-- Asociación -->
+      <div class="fifa-section">
+        <button class="fifa-arrow" onclick="changeAssociation(-1)">⬅</button>
+        <img id="fifa-association-img" src="" alt="Asociación" class="fifa-image">
+        <button class="fifa-arrow" onclick="changeAssociation(1)">➡</button>
+      </div>
+      <p id="fifa-association-name" class="fifa-title"></p>
+      <!-- País -->
+      <div class="fifa-section">
+        <button class="fifa-arrow" onclick="changeCountry(-1)">⬅</button>
+        <img id="fifa-country-img" src="" alt="País" class="fifa-image">
+        <button class="fifa-arrow" onclick="changeCountry(1)">➡</button>
+      </div>
+      <p id="fifa-country-name" class="fifa-title"></p>
+      <!-- Club -->
+      <div class="fifa-section">
+        <button class="fifa-arrow" onclick="changeClub(-1)">⬅</button>
+        <img id="fifa-club-img" src="" alt="Club" class="fifa-image-club">
+        <button class="fifa-arrow" onclick="changeClub(1)">➡</button>
+      </div>
+      <p id="fifa-club-name" class="fifa-title"></p>
+      <!-- Botón seleccionar -->
+      <a id="fifa-select-btn" href="#" class="fifa-button" target="_blank">Escoger</a>
+  
+    </div>
+    
+  </div>
+
+  <!-------------------------------------- FOOTER  -------------------------------------->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <footer class="galaxy-footer">
+    <!-- Franja superior -->
+    <div class="gf-top-banner">
+      <a href="https://grafizmultiweb.github.io/wiki-grafiz/" class="gf-logo-link">
+        <img src="https://i.ibb.co/VWW634q7/grafiz-wikigrafiz-logo.png" alt="Wiki Fútbol" class="gf-logo">
+      </a>
+    </div>
+  
+    <!-- Contenido principal -->
+    <div class="gf-main">
+      
+      <!-- Logo + Descripción -->
+      <div class="gf-section gf-about">
+        <img src="img/icono.png" alt="logo" class="gf-logo"> <br>
+        <p class="gf-text">
+          Bienvenido a Grafiz Fútbol, un espacio donde encontrarás ilustraciones personalizadas de equipos, junto con información detallada, estadísticas y noticias. Todo del fútbol reunido en un solo lugar.
+        </p>
+      </div>
+  
+
+      <!-- Enlaces útiles -->
+      <div class="gf-section gf-links">
+        <h3 class="gf-title">Explora</h3>
+        <ul>
+          <li><a href="#" class="gf-link">Inicio</a></li>
+          <li><a href="https://grafizmultiweb.github.io/wiki-grafiz/sobre-nosotros.html" class="gf-link">Sobre Nosotros</a></li>
+          <li><a href="https://grafizmultiweb.github.io/grafiz-multiweb/servicios.html" class="gf-link">Servicios</a></li>
+          <li><a href="https://grafizmultiweb.github.io/MiPortafolio-FelipePulido/" class="gf-link">Portafolio</a></li>
+          <li><a href="https://w.app/1hp6qi" class="gf-link">Contacto</a></li>
+        </ul>
+      </div>
+  
+      <!-- Proyectos recientes -->
+      <div class="gf-section gf-projects">
+        <h3 class="gf-title">Canales</h3>
+        <a href="https://grafizmultiweb.github.io/grafiz-multiweb/" class="gf-project">
+          <img src="https://i.ibb.co/6RhNnbF6/grafiz-logo.png" alt="p1" class="gf-thumb">
+          <span>Grafiz MultiWeb</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizfutbol/" class="gf-project">
+          <img src="https://i.ibb.co/9HbBxjym/grafiz-grafizfutbol-logo.png" alt="p2" class="gf-thumb">
+          <span>Grafiz Futbol</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizcomics/" class="gf-project">
+          <img src="https://i.ibb.co/0yrmDskn/grafiz-grafizcomics-logo.png" alt="p3" class="gf-thumb">
+          <span>Grafiz Comics</span>
+        </a>
+      </div>
+    </div> 
+
+  
+    <!-- Redes sociales --> 
+    <div class="gf-social">
+      <a href="https://www.instagram.com/grafi_z?igsh=MTFzcHhmY3doZWUzOQ==" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/9kp24fX4/icono-instagram.png" alt="Instagram">
+      </a>
+      <a href="https://www.facebook.com/share/1EpBCpL2F2/" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/67rtSF2w/icono-facebook.png" alt="Facebook">
+      </a>
+      <a href="https://w.app/1hp6qi" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/KxsKNTkB/icono-whatsapp.png" alt="Whatsapp">
+      </a>
+      <a href="https://www.youtube.com/channel/UC_Tm_gXBYH-zNnCLjwzZ-Nw" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/dwsq4byt/icono-youtube.png" alt="YouTube">
+      </a>
+      <a href="https://www.behance.net/felipepulido4" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/DDC1kvJB/icono-behance.png" alt="Behance">
+      </a>
+      <a href="https://www.linkedin.com/in/felipe-pulido-12807a339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/Q7Y2J1Yt/icono-linkedin.png" alt="LinkedIn">
+      </a>
+    </div>
+  
+    <!-- Derechos -->
+    <div class="gf-bottom-bar">
+      <p>© 2025 Todos los derechos reservados Grafiz MultiWeb | Felipe Pulido </p>
+    </div>
+  </footer>
+
+
+
+<script src="Javascript/script.js"></script>
+</body>
+</html>
